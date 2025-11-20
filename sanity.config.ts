@@ -7,7 +7,7 @@ export default defineConfig({
   name: 'default',
   title: 'curry',
 
-  projectId: '0uaxe5w2',
+  projectId: 'pht9wrix',
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
